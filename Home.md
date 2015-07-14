@@ -75,6 +75,8 @@ Servers Citrix web xD
 Get access to many sensitive information
 
 1. Index of /admin
+https://cloud.githubusercontent.com/assets/13194331/8674806/c347784a-2a5d-11e5-9d2d-e64405a34d4f.png
+
 2. Index of /passwd
 
 ![](https://cloud.githubusercontent.com/assets/13194331/8668180/c80dda96-2a25-11e5-9dde-e53331b41e9d.png)
@@ -115,6 +117,7 @@ Get access to many sensitive information
 ![](https://cloud.githubusercontent.com/assets/13194331/8668688/66d116d4-2a2b-11e5-88eb-819dde43ae46.png)
 
 9. inurl:adpassword.txt
+
 inurl:webeditor.php
 inurl:file_upload.php
 
