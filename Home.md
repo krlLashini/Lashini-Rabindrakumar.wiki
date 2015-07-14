@@ -1,6 +1,6 @@
 Welcome to the Lashini-Rabindrakumar wiki!
 
-                                    **# GOOGLE HACKING**
+                                    ** GOOGLE HACKING **
 
 Google hacking is a computer hacking technique that uses Google Search and other Google applications to find security holes in the configuration and computer code that websites use.
 Google hacking involves using advanced operators in the Google search engine to locate specific strings of text within search results. Some of the more popular examples are finding specific versions of vulnerable Web applications. 
