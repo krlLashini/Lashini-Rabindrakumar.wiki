@@ -1,6 +1,6 @@
 Welcome to the Lashini-Rabindrakumar wiki!
 
-                                             **# GOOGLE HACKING**
+                                          **# GOOGLE HACKING**
 
 Google hacking is a computer hacking technique that uses Google Search and other Google applications to find security holes in the configuration and computer code that websites use.
 Google hacking involves using advanced operators in the Google search engine to locate specific strings of text within search results. Some of the more popular examples are finding specific versions of vulnerable Web applications. 
@@ -116,38 +116,47 @@ https://cloud.githubusercontent.com/assets/13194331/8674806/c347784a-2a5d-11e5-9
 
 ![](https://cloud.githubusercontent.com/assets/13194331/8668688/66d116d4-2a2b-11e5-88eb-819dde43ae46.png)
 
-9. inurl:adpassword.txt
+9. inurl:webeditor.php
 
-inurl:webeditor.php
-inurl:file_upload.php
+![](https://cloud.githubusercontent.com/assets/13194331/8674940/b67dc316-2a5e-11e5-8d3c-9adce2782e2b.png)
 
-intitle:"Index of" .sh_history
-intitle:"Index of" .bash_history
+10. intitle:"Index of" .sh_history
 
-intitle:"index of" people.lst
+![](https://cloud.githubusercontent.com/assets/13194331/8675047/5487c5d4-2a5f-11e5-900e-854a2a421bde.png)
 
-intitle:"index of" etc/shadow
+![](https://cloud.githubusercontent.com/assets/13194331/8675048/54b6ffde-2a5f-11e5-88f7-af8b9837f5b9.png)
 
-intitle:"index of" master.passwd
+11. intitle:"Index of" .bash_history
 
-intitle:"index of" members OR accounts
-intitle:"index of" user_carts OR user_cart
+![](https://cloud.githubusercontent.com/assets/13194331/8675110/a96bb29a-2a5f-11e5-9ef2-dfcf75f9138e.png)
+
+12. intitle:"index of" people.lst
+
+![](https://cloud.githubusercontent.com/assets/13194331/8675158/eeef07f4-2a5f-11e5-8eba-7511dbba1daa.png)
+
+13. intitle:"index of" master.passwd
+
+![](https://cloud.githubusercontent.com/assets/13194331/8675216/484aa3bc-2a60-11e5-8abe-61c6e4017b97.png)
+
+14. intitle:"index of" members OR accounts
+
+![](https://cloud.githubusercontent.com/assets/13194331/8675261/7bcd54be-2a60-11e5-990b-cdf8f2367f19.png)
+
+15. intitle:"index of" user_carts OR user_cart
 
 ![](https://cloud.githubusercontent.com/assets/13194331/8668515/854a4560-2a29-11e5-987c-24dd8c3aaedb.png)
 
-allintitle: sensitive filetype:doc
-allintitle: restricted filetype :mail
-allintitle: restricted filetype:doc site:gov
+16. allintitle: restricted filetype:doc site:gov
 
 ![](https://cloud.githubusercontent.com/assets/13194331/8668461/da58ffe8-2a28-11e5-8164-e9e41460b71b.png)
 
 *** To search for sites vulnerable to Cross-Sites Scripting (XSS) attacks ***
 
-allinurl:/scripts/cart32.exe
-allinurl:/CuteNews/show_archives.php
+17. allinurl:/scripts/cart32.exe
+18. allinurl:/CuteNews/show_archives.php
 
 ![](https://cloud.githubusercontent.com/assets/13194331/8668393/2b7125d2-2a28-11e5-9db7-f93bf74c9ff8.png)
 
-allinurl:/phpinfo.php
+19. allinurl:/phpinfo.php
 
 https://cloud.githubusercontent.com/assets/13194331/8668431/8a7c9a98-2a28-11e5-8f88-c4f55426c077.png
